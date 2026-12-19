@@ -1,14 +1,14 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'"><title>심성민 — 디지털인문학응용 AI 대화 기록</title>
 <style>
-.file{display:inline-block;margin:9px 6px 0 0;padding:3px 10px;border-radius:5px;background:#f7f1ed;color:#753446;font-size:13px;border:1px solid #e8dbd5}*{box-sizing:border-box}body{margin:0 auto;padding:45px 20px 80px;max-width:910px;background:#faf9f6;color:#252326;font:16px/1.68 system-ui,sans-serif;overflow-wrap:anywhere}b,time{color:#861937}h1{font-size:clamp(25px,4vw,35px);letter-spacing:-.05em;margin:10px 0}p,small{color:#655e61;font-size:14px}nav{display:flex;flex-wrap:wrap;gap:7px;margin:24px 0 14px}button,input{border:1px solid #ddd7d3;padding:8px 13px;font:inherit;font-size:14px;background:white;border-radius:7px;color:inherit}input{flex:1;min-width:150px}button,summary{cursor:pointer}button[aria-pressed=true]{background:#811634;color:white}details{background:white;border:1px solid #e2dbd7;margin:10px 0;border-radius:10px}summary{display:flex;align-items:center;gap:16px;padding:19px;line-height:1.45}summary::-webkit-details-marker{display:none}summary:after{content:'＋';color:#861937}details[open]>summary:after{content:'−'}summary:hover{background:#fcf6f5}time{font-weight:bold;font-variant-numeric:tabular-nums}small{margin-left:auto;white-space:nowrap}article{padding:24px;border-top:1px solid #eee6e4}article b,em{font-size:14px}em{float:right;color:#746e6b;font-style:normal}section,#prompt{background:#f7f7f6;padding:17px;margin-top:15px;border-radius:6px}section b{color:#295665}div{white-space:pre-wrap;margin-top:8px}#prompt{margin:15px;font-size:14px}#prompt summary{padding:0;font-weight:bold}output{font-size:14px;color:#6b565c}@media(max-width:600px){body{padding:24px 12px}summary{font-size:14px;gap:9px;padding:15px 10px}article,section{padding:13px}input{flex-basis:100%}}@media print{nav{display:none}article,summary{break-inside:avoid}body{font-size:10pt;padding:0}}
+.file{display:inline-block;margin:9px 6px 0 0;padding:3px 10px;border-radius:5px;background:#f7f1ed;color:#753446;font-size:13px;border:1px solid #e8dbd5}*{box-sizing:border-box}body{margin:0 auto;padding:45px 20px 80px;max-width:910px;background:#faf9f6;color:#252326;font:16px/1.68 system-ui,sans-serif;overflow-wrap:anywhere}b,time{color:#861937}h1{font-size:clamp(25px,4vw,35px);letter-spacing:-.05em;margin:10px 0}p,small{color:#655e61;font-size:14px}nav{display:flex;flex-wrap:wrap;gap:7px;margin:24px 0 14px}button{border:1px solid #ddd7d3;padding:8px 13px;font:inherit;font-size:14px;background:white;border-radius:7px;color:inherit}button,summary{cursor:pointer}button[aria-pressed=true]{background:#811634;color:white}details{background:white;border:1px solid #e2dbd7;margin:10px 0;border-radius:10px}summary{display:flex;align-items:center;gap:16px;padding:19px;line-height:1.45}summary::-webkit-details-marker{display:none}summary:after{content:'＋';color:#861937}details[open]>summary:after{content:'−'}summary:hover{background:#fcf6f5}time{font-weight:bold;font-variant-numeric:tabular-nums}small{margin-left:auto;white-space:nowrap}article{padding:24px;border-top:1px solid #eee6e4}article b,em{font-size:14px}em{float:right;color:#746e6b;font-style:normal}section,#prompt{background:#f7f7f6;padding:17px;margin-top:15px;border-radius:6px}section b{color:#295665}div{white-space:pre-wrap;margin-top:8px}#prompt{margin:15px;font-size:14px}#prompt summary{padding:0;font-weight:bold}output{font-size:14px;color:#6b565c}@media(max-width:600px){body{padding:24px 12px}summary{font-size:14px;gap:9px;padding:15px 10px}article,section{padding:13px}}@media print{nav{display:none}article,summary{break-inside:avoid}body{font-size:10pt;padding:0}}
 article{padding:0}.qa{margin:0;border:0;background:transparent}.qa summary{padding:15px 20px;align-items:flex-start}.ask{flex:1;min-width:0}.ask div{margin-top:5px;line-height:1.6}.qa section{margin:0 18px 18px}.qa[open]>summary{background:#fcf6f5}.qa summary:after{margin-top:1px}summary:focus-visible{outline:2px solid #861937;outline-offset:-2px}@media(max-width:600px){.qa summary{padding:13px}.qa section{margin:0 9px 12px}}
 </style><header><b>디지털인문학응용　 /　 심성민</b><h1>석탑대동제 웹사이트 제작 대화 기록</h1>
 <p>2026. 11. 02. – 12. 11.　한국 시간 기준</p>
 <p>개인 포트폴리오와 D팀 챗봇의 제작 전 탐색 및 구현 과정에서 나눈 Codex 대화 중 관련 요청과 당시 답변을 발췌했습니다. 첨부파일과 공유 화면은 해당 질문 아래에 표시하고 원본은 포함하지 않았습니다. 중간 작업 메시지, 일부 링크와 서식, 연락처와 접속 정보는 생략했습니다. Google AI Studio 내부 대화는 포함하지 않았으며, 제작용 프롬프트는 11월 23일 기록에 별도로 실었습니다.</p></header>
-<nav><button aria-pressed="true">전체</button><button aria-pressed="false">포트폴리오</button><button aria-pressed="false">챗봇</button><input type="search" aria-label="대화 검색" placeholder="질문과 답변 검색"><button id="toggle">모두 펼치기</button></nav><output aria-live="polite">10일간의 대화 112건</output><p>질문을 누르면 답변이 펼쳐지고, 다시 누르면 접힙니다.</p>
-<details class="day" open><summary><time>11.02</time><strong>제작 전 탐색 · 그래프 펼치기</strong><small>1건</small></summary><article data-cat="포트폴리오"><details class="qa"><summary><span class="ask"><b>심성민　17:20</b><em>포트폴리오</em><div>음 그치 중복이 되긴 하겠네. 그럼 너말대로 [결론적으로 축제 → Day → 분류 → 개별 주체를 원본 구조로 삼고, 축제별 전체 보기·날짜별 보기·분류별 보기는 쿼리로 조절하는 방식이 가장 깔끔합니다. 전체 그래프를 한 번에 펼치는 것보다 단계별 확장을 기본으로 삼는 편이 읽기 쉽습니다.] 이렇게 한다면 미리보기로 나왔을 때 어떻게 구현이 될 수 있을지 미리보기 줘봐</div></span></summary><section><b>Codex　17:22</b><div>[당시 그래프 미리보기 생략]
+<nav><button aria-pressed="true">전체</button><button aria-pressed="false">포트폴리오</button><button aria-pressed="false">챗봇</button><button id="toggle">모두 펼치기</button></nav><output aria-live="polite">10일간의 대화 112건</output><p>날짜를 누르면 질문 목록이 열립니다. 질문을 누르면 답변을 볼 수 있습니다.</p>
+<details class="day"><summary><time>11.02</time><strong>제작 전 탐색 · 그래프 펼치기</strong><small>1건</small></summary><article data-cat="포트폴리오"><details class="qa"><summary><span class="ask"><b>심성민　17:20</b><em>포트폴리오</em><div>음 그치 중복이 되긴 하겠네. 그럼 너말대로 [결론적으로 축제 → Day → 분류 → 개별 주체를 원본 구조로 삼고, 축제별 전체 보기·날짜별 보기·분류별 보기는 쿼리로 조절하는 방식이 가장 깔끔합니다. 전체 그래프를 한 번에 펼치는 것보다 단계별 확장을 기본으로 삼는 편이 읽기 쉽습니다.] 이렇게 한다면 미리보기로 나왔을 때 어떻게 구현이 될 수 있을지 미리보기 줘봐</div></span></summary><section><b>Codex　17:22</b><div>[당시 그래프 미리보기 생략]
 
-축제 노드부터 차례대로 눌러 펼치거나, 위에서 연도·날짜·분류를 선택해 쿼리 결과 형태로 바로 확인할 수 있습니다. 학생단체 이름은 구조 시연용 예시입니다.</div></section></details></article></details><details class="day" open><summary><time>11.09</time><strong>제작 전 탐색 · 조회 질문과 표·그래프</strong><small>2건</small></summary><article data-cat="포트폴리오"><details class="qa"><summary><span class="ask"><b>심성민　17:58</b><em>포트폴리오</em><div>이 Json으로 뭘 할 수 있나. 어떤 질문들을 쿼리로 확인할 수 있는지 점검해볼 수 있어?</div><span class="file">붙여넣은 파일 · Neo4j 그래프 데이터</span></span></summary><section><b>Codex　18:00</b><div>점검해보니 이 파일은 Neo4j 그래프를 내보낸 JSONL 형태입니다. 노드와 관계가 모두 들어 있어서 현재 연구 질문 대부분을 Cypher로 확인할 수 있습니다.
+축제 노드부터 차례대로 눌러 펼치거나, 위에서 연도·날짜·분류를 선택해 쿼리 결과 형태로 바로 확인할 수 있습니다. 학생단체 이름은 구조 시연용 예시입니다.</div></section></details></article></details><details class="day"><summary><time>11.09</time><strong>제작 전 탐색 · 조회 질문과 표·그래프</strong><small>2건</small></summary><article data-cat="포트폴리오"><details class="qa"><summary><span class="ask"><b>심성민　17:58</b><em>포트폴리오</em><div>이 Json으로 뭘 할 수 있나. 어떤 질문들을 쿼리로 확인할 수 있는지 점검해볼 수 있어?</div><span class="file">붙여넣은 파일 · Neo4j 그래프 데이터</span></span></summary><section><b>Codex　18:00</b><div>점검해보니 이 파일은 Neo4j 그래프를 내보낸 JSONL 형태입니다. 노드와 관계가 모두 들어 있어서 현재 연구 질문 대부분을 Cypher로 확인할 수 있습니다.
 
 분석한 JSON 파일
 
@@ -311,7 +311,7 @@ RETURN a,
 cypher
 RETURN p, 집계값들
 
-RETURN 집계값들만 있으면 표만 나오고, p가 포함돼야 그래프를 함께 볼 수 있습니다.</div></section></details></article></details><details class="day" open><summary><time>11.16</time><strong>포트폴리오 기획과 README</strong><small>7건</small></summary><article data-cat="포트폴리오"><details class="qa"><summary><span class="ask"><b>심성민　17:31</b><em>포트폴리오</em><div>https://sy527991.github.io/portfolio/#home
+RETURN 집계값들만 있으면 표만 나오고, p가 포함돼야 그래프를 함께 볼 수 있습니다.</div></section></details></article></details><details class="day"><summary><time>11.16</time><strong>포트폴리오 기획과 README</strong><small>7건</small></summary><article data-cat="포트폴리오"><details class="qa"><summary><span class="ask"><b>심성민　17:31</b><em>포트폴리오</em><div>https://sy527991.github.io/portfolio/#home
 이런식으로 구현해야함. 디자인은 바뀔 수도 있고 내용적으로 저런 게 들어가야해</div></span></summary><section><b>Codex　17:32</b><div>확인했어. 단순한 프로젝트 소개 페이지가 아니라, 예시 포트폴리오처럼 개인 포트폴리오 안에 디지털인문학 프로젝트를 대표 작업으로 넣는 형식으로 구현해야 해.
 
 예시 사이트의 핵심 구조는 다음과 같아.
@@ -1320,7 +1320,7 @@ markdown
 3. 홈페이지 화면과 필터 명세  
 4. 저장소 구조와 실행 방법  
 
-그리고 상세 명단·긴 분석·전체 Cypher는 별도 파일로 분리하는 것이 가장 깔끔하다.</div></section></details></article></details><details class="day" open><summary><time>11.23</time><strong>디자인 시안과 Google AI Studio</strong><small>28건</small></summary><article data-cat="포트폴리오"><details class="qa"><summary><span class="ask"><b>심성민　15:37</b><em>포트폴리오</em><div>이게 리드미파일이고 이제 홈페이지를 좀 만들어봐야하거든. 지금 열어둔 페이지에서 깃허브로 웹페이지 배포하기 칸을 보고 내가 어떤 홈페이지를 만들면 좋을지 제안해봐.</div><span class="file">첨부파일 · README.md</span></span></summary><section><b>Codex　15:39</b><div>README와 실습 안내를 기준으로 보면, 가장 적합한 형태는 “데이터 스토리텔링형 단일 페이지 연구 전시관”이야. 단순히 README를 웹에 옮긴 보고서형 페이지보다는, 핵심 수치·그래프·질문을 차례로 탐색하는 홈페이지가 좋다.
+그리고 상세 명단·긴 분석·전체 Cypher는 별도 파일로 분리하는 것이 가장 깔끔하다.</div></section></details></article></details><details class="day"><summary><time>11.23</time><strong>디자인 시안과 Google AI Studio</strong><small>28건</small></summary><article data-cat="포트폴리오"><details class="qa"><summary><span class="ask"><b>심성민　15:37</b><em>포트폴리오</em><div>이게 리드미파일이고 이제 홈페이지를 좀 만들어봐야하거든. 지금 열어둔 페이지에서 깃허브로 웹페이지 배포하기 칸을 보고 내가 어떤 홈페이지를 만들면 좋을지 제안해봐.</div><span class="file">첨부파일 · README.md</span></span></summary><section><b>Codex　15:39</b><div>README와 실습 안내를 기준으로 보면, 가장 적합한 형태는 “데이터 스토리텔링형 단일 페이지 연구 전시관”이야. 단순히 README를 웹에 옮긴 보고서형 페이지보다는, 핵심 수치·그래프·질문을 차례로 탐색하는 홈페이지가 좋다.
 
 위키독스 실습도 README를 바탕으로 AI가 index.html을 만들고 GitHub Pages에 배포하는 흐름이므로, 처음부터 복잡한 서버나 실시간 Neo4j 연결까지 만들 필요는 없다. 위키독스 GitHub Pages 실습 안내
 
@@ -3042,7 +3042,7 @@ React/Vite가 필요 없다면 제가 만든 단일 HTML을 사용하는 편이 
 
 GitHub Pages는 선택한 배포 폴더의 최상단에서 소문자 index.html을 진입 파일로 찾습니다. GitHub 공식 설명
 
-정확한 원인을 확정하려면 GitHub 저장소 첫 화면의 파일 목록 스크린샷 한 장만 보내주세요. 특히 package.json, src, dist, index.html이 보이게 찍어주면 됩니다.</div></section></details></article></details><details class="day" open><summary><time>11.30</time><strong>지식그래프 구현과 배포</strong><small>26건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　17:16</b><em>챗봇</em><div>.env.local과 mcp_config.json의 AuraDB 및 Gemini API 연결 상태를 먼저 테스트해 줘. 정상 연결되면 프로젝트 폴더 안의 기획안과 현재 AuraDB 그래프 스키마를 분석해서 GraphRAG 챗봇 프롬프트와 쿼리 로직을 최적화한 뒤, npm run dev로 개발 서버를 실행해 줘.</div></span></summary><section><b>Codex　17:23</b><div>D팀 석탑대동제 챗봇을 구현했고, 로컬 개발 서버에서 실제 질문까지 검증했어. 챗봇 열기
+정확한 원인을 확정하려면 GitHub 저장소 첫 화면의 파일 목록 스크린샷 한 장만 보내주세요. 특히 package.json, src, dist, index.html이 보이게 찍어주면 됩니다.</div></section></details></article></details><details class="day"><summary><time>11.30</time><strong>지식그래프 구현과 배포</strong><small>26건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　17:16</b><em>챗봇</em><div>.env.local과 mcp_config.json의 AuraDB 및 Gemini API 연결 상태를 먼저 테스트해 줘. 정상 연결되면 프로젝트 폴더 안의 기획안과 현재 AuraDB 그래프 스키마를 분석해서 GraphRAG 챗봇 프롬프트와 쿼리 로직을 최적화한 뒤, npm run dev로 개발 서버를 실행해 줘.</div></span></summary><section><b>Codex　17:23</b><div>D팀 석탑대동제 챗봇을 구현했고, 로컬 개발 서버에서 실제 질문까지 검증했어. 챗봇 열기
 
 - 연결 확인 — AuraDB 읽기 전용 MCP로 노드 150개를 조회했고, Gemini 인증과 실제 응답 생성도 확인했어.
 - 챗봇 구현 — 기획안의 네 가지 연구 질문을 실제 그래프 구조에 맞췄어. 자유 질문은 Gemini가 조회 조건으로 해석하고, 서버는 검증된 읽기 전용 Cypher를 실행해. 화면에서 답변, 관계 경로, 결과 표, 실행된 Cypher를 확인할 수 있어.
@@ -3178,7 +3178,7 @@ Gemini 키나 AuraDB 비밀번호를 바꿀 때만 별도 챗봇 프로젝트의
 - 추천 질문은 Gemini를 건너뛰고 AuraDB를 바로 조회해서 3.8초에 성공했어요.
 - 직접 입력한 질문은 Gemini가 먼저 해석하는데, 이번에는 12.3초 뒤 오류가 났어요. 앱에 설정된 Gemini 대기 시간인 12초에 걸린 것으로 보여요.
 
-이번 테스트에서는 Gemini 호출 구간에서 지연이 발생했어요. 무료 등급의 요청 한도에 걸렸는지는 확인되지 않았습니다.</div></section></details></article></details><details class="day" open><summary><time>12.01</time><strong>그래프 탐색과 최근 질문</strong><small>8건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　13:41</b><em>챗봇</em><div>우리 지금 챗봇 만든 거에 수정할 사항들 알려줄게
+이번 테스트에서는 Gemini 호출 구간에서 지연이 발생했어요. 무료 등급의 요청 한도에 걸렸는지는 확인되지 않았습니다.</div></section></details></article></details><details class="day"><summary><time>12.01</time><strong>그래프 탐색과 최근 질문</strong><small>8건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　13:41</b><em>챗봇</em><div>우리 지금 챗봇 만든 거에 수정할 사항들 알려줄게
 
 - 이전 질문 5개는 밑에 기록 남도록 구현
 - 조회기록 JSON 바로 위에 인문학적 해석 칸 만들고 인문학적 해석 형태로 답변주기.. 레퍼런스는 우리 지식그래프 D팀 기획안에 인문학적 해석 칸 있어. 그거보고 챗봇에 넣은 질문에 대한 내용을 기반으로 한 인문학적 해석을 구성해줘
@@ -3241,7 +3241,7 @@ KUdyssey
 
 최근 질문 5개, 인문학적 해석, 마우스 강조·블러, 그래프 초기화와 공연·부스별 탐색, 노드 색상 변경이 포함됐어요. API 키와 AuraDB 접속 정보는 커밋에서 제외됐습니다.
 
-Vercel 자동 배포도 반영됐어요. 공개 사이트에서 최근 질문 영역이 표시되고, 전체 탐색 API가 공연·부스 참여 기록 236건을 반환하는 것을 확인했어요. 공개 챗봇 열기</div></section></details></article></details><details class="day" open><summary><time>12.03</time><strong>연도별 비교 화면 설계</strong><small>24건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　16:46</b><em>챗봇</em><div>이거 두 개 처럼 좀 데이터 개괄? 같은 걸 추가하는 건 어떤 것 같나</div><span class="file">첨부파일 · 이미지 1장</span><span class="file">공유 화면 · 1장</span></span></summary><section><b>Codex　16:47</b><div>추가하는 게 좋아요. 지금 챗봇은 질문을 입력한 뒤에야 어떤 데이터가 있는지 감이 와요. 검색 전에 짧은 데이터 개요가 있으면, 처음 방문한 사람도 “여기서 뭘 물어볼 수 있지?”를 바로 파악할 수 있어요.
+Vercel 자동 배포도 반영됐어요. 공개 사이트에서 최근 질문 영역이 표시되고, 전체 탐색 API가 공연·부스 참여 기록 236건을 반환하는 것을 확인했어요. 공개 챗봇 열기</div></section></details></article></details><details class="day"><summary><time>12.03</time><strong>연도별 비교 화면 설계</strong><small>24건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　16:46</b><em>챗봇</em><div>이거 두 개 처럼 좀 데이터 개괄? 같은 걸 추가하는 건 어떤 것 같나</div><span class="file">첨부파일 · 이미지 1장</span><span class="file">공유 화면 · 1장</span></span></summary><section><b>Codex　16:47</b><div>추가하는 게 좋아요. 지금 챗봇은 질문을 입력한 뒤에야 어떤 데이터가 있는지 감이 와요. 검색 전에 짧은 데이터 개요가 있으면, 처음 방문한 사람도 “여기서 뭘 물어볼 수 있지?”를 바로 파악할 수 있어요.
 
 두 예시 중에서는 첫 번째처럼 짧은 개요를 챗봇에 넣고, 두 번째처럼 자세한 연도별 비교는 ‘자세히 보기’에서 펼치는 구성을 추천해요.
 
@@ -3341,7 +3341,7 @@ AuraDB가 응답하기 전에 일자 노드를 더블클릭하면 그 입력이 
 
 중요한 건 탭을 바꿔도 질문의 범위를 유지하는 것 같아. 예를 들어 “두 해 모두 출연한 연예인”을 물었다면, 세로 탭에서도 그 연예인들만 나와야 가로에서 보던 답을 그대로 비교할 수 있어. 축제 전체를 보고 싶을 때는 기존 전체 탐색으로 들어가고.
 
-탭 이름도 가로 / 세로보다 질문 결과 / 두 해 비교가 좋아. 사용자가 방향을 고르기 전에 *무엇을 볼 수 있는지* 알 수 있으니까.</div></section></details></article></details><details class="day" open><summary><time>12.04</time><strong>재참여율 분석과 조회 근거 검증</strong><small>12건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　12:06</b><em>챗봇</em><div>이거 비율이 나오게끔 수정해줄래</div><span class="file">첨부파일 · 이미지 1장</span></span></summary><section><b>Codex　12:07</b><div>챗봇에서 학생 공연팀의 비중을 물으면 답변과 결과 표에 전체 팀 수, 해당 유형의 팀 수, 비율이 함께 나오도록 수정했어요. 첨부한 질문으로 확인한 결과예요.
+탭 이름도 가로 / 세로보다 질문 결과 / 두 해 비교가 좋아. 사용자가 방향을 고르기 전에 *무엇을 볼 수 있는지* 알 수 있으니까.</div></section></details></article></details><details class="day"><summary><time>12.04</time><strong>재참여율 분석과 조회 근거 검증</strong><small>12건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　12:06</b><em>챗봇</em><div>이거 비율이 나오게끔 수정해줄래</div><span class="file">첨부파일 · 이미지 1장</span></span></summary><section><b>Codex　12:07</b><div>챗봇에서 학생 공연팀의 비중을 물으면 답변과 결과 표에 전체 팀 수, 해당 유형의 팀 수, 비율이 함께 나오도록 수정했어요. 첨부한 질문으로 확인한 결과예요.
 
 | 연도 | 전체 학생 공연팀 | 개별참여단체 | 비율 |
 |---|---:|---:|---:|
@@ -3400,10 +3400,10 @@ AuraDB가 응답하기 전에 일자 노드를 더블클릭하면 그 입력이 
 
 예를 들어 ‘2026년 2일차 학생 공연’을 누르면 검색 조건이 2026년·2일차이고 JSON에는 8건이 나와요. 이어서 ‘2026년 3일차 학생 부스’를 누르면 2026년·3일차로 바뀌고 부스 운영 기록 9건이 표시돼요.
 
-‘일자별 부스 운영’과 ‘부스 운영 유형’은 JSON과 Cypher가 같아요. 두 질문 모두 같은 부스 운영 기록 153건을 조회한 뒤, 전자는 일차·운영 기간별로, 후자는 학생 소속·외부 조직 산업군별로 집계해요. 이 두 질문에서 답변과 표만 달라지는 건 정상이에요.</div></section></details></article></details><details class="day" open><summary><time>12.05</time><strong>부스 집계 기준 수정</strong><small>2건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　14:28</b><em>챗봇</em><div>이거 답변에 
+‘일자별 부스 운영’과 ‘부스 운영 유형’은 JSON과 Cypher가 같아요. 두 질문 모두 같은 부스 운영 기록 153건을 조회한 뒤, 전자는 일차·운영 기간별로, 후자는 학생 소속·외부 조직 산업군별로 집계해요. 이 두 질문에서 답변과 표만 달라지는 건 정상이에요.</div></section></details></article></details><details class="day"><summary><time>12.05</time><strong>부스 집계 기준 수정</strong><small>2건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　14:28</b><em>챗봇</em><div>이거 답변에 
 &#x27;같은 팀이 한 해에 여러 날 공연해도 한 번만 집계했어요.&#x27;를 수정하자. &#x27;같은 조직이 한 해에 여러 번 부스를 운영해도 한 번만 집계했어요&#x27;로</div><span class="file">첨부파일 · 이미지 1장</span></span></summary><section><b>Codex　14:29</b><div>로컬 챗봇의 부스 산업군 비율 답변 아래 안내를 이렇게 수정했어요.
 
-“같은 조직이 한 해에 여러 번 부스를 운영해도 한 번만 집계했어요.”</div></section></details></article><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　14:30</b><em>챗봇</em><div>해당수정사항 반영해서 깃허브에 커밋&amp;푸쉬해줘</div></span></summary><section><b>Codex　14:31</b><div>부스 산업군 비율 답변의 안내 문구를 “같은 조직이 한 해에 여러 번 부스를 운영해도 한 번만 집계했어요.”로 수정해 GitHub main에 푸시했어요. 타입 검사를 통과했고, 원격 저장소에 반영된 것도 확인했어요. 커밋 845550c 보기</div></section></details></article></details><details class="day" open><summary><time>12.11</time><strong>웹 개발자 표기와 최종 반영</strong><small>2건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　22:11</b><em>챗봇</em><div>석탑지식그래프에서 그 맨 위 D팀 옆에 개발 : 심성민으로 할 수 있나
+“같은 조직이 한 해에 여러 번 부스를 운영해도 한 번만 집계했어요.”</div></section></details></article><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　14:30</b><em>챗봇</em><div>해당수정사항 반영해서 깃허브에 커밋&amp;푸쉬해줘</div></span></summary><section><b>Codex　14:31</b><div>부스 산업군 비율 답변의 안내 문구를 “같은 조직이 한 해에 여러 번 부스를 운영해도 한 번만 집계했어요.”로 수정해 GitHub main에 푸시했어요. 타입 검사를 통과했고, 원격 저장소에 반영된 것도 확인했어요. 커밋 845550c 보기</div></section></details></article></details><details class="day"><summary><time>12.11</time><strong>웹 개발자 표기와 최종 반영</strong><small>2건</small></summary><article data-cat="챗봇"><details class="qa"><summary><span class="ask"><b>심성민　22:11</b><em>챗봇</em><div>석탑지식그래프에서 그 맨 위 D팀 옆에 개발 : 심성민으로 할 수 있나
 
 아니면 뭐 다른 적절한 말이 있으면 그것도 좋아. 맨 밑에도 마찬가지로 추가했으면 하는데</div></span></summary><section><b>Codex　22:11</b><div>상단 D팀 옆과 맨 아래에 ‘웹 개발 · 심성민’을 추가했어요. 개발 역할을 명확히 보여주는 표현으로 골랐고, 모바일에서는 문구 전체가 함께 줄바꿈되도록 했어요.
 
@@ -3411,18 +3411,18 @@ AuraDB가 응답하기 전에 일자 노드를 더블클릭하면 그 입력이 
 
 커밋 07b9e9b 보기</div></section></details></article></details>
 <script>
-const days=[...document.querySelectorAll('.day')],filters=[...document.querySelectorAll('[aria-pressed]')],q=document.querySelector('input'),toggle=document.querySelector('#toggle'),promptBox=document.querySelector('#prompt');
+const days=[...document.querySelectorAll('.day')],filters=[...document.querySelectorAll('[aria-pressed]')],toggle=document.querySelector('#toggle'),promptBox=document.querySelector('#prompt');
 let cat='전체';
 function label(){toggle.textContent=days.some(d=>!d.hidden&&!d.open)?'날짜 모두 펼치기':'날짜 모두 접기'}
 function update(){
-let count=0,term=q.value.trim().normalize().toLowerCase();
+let count=0;
 for(const d of days){let n=0;for(const a of d.querySelectorAll('article')){
-a.hidden=(cat!='전체'&&a.dataset.cat!=cat)||!a.textContent.normalize().toLowerCase().includes(term);
+a.hidden=cat!='전체'&&a.dataset.cat!=cat;
 a.querySelector(".qa").open=false;if(!a.hidden)n++}
-const extra=d.querySelector('#prompt');if(extra){extra.hidden=cat=='챗봇'||!extra.textContent.normalize().toLowerCase().includes(term);extra.open=!!term&&!extra.hidden}
-d.hidden=!n&&(!extra||extra.hidden);d.open=!d.hidden;d.querySelector('small').textContent=n?n+'건':'별첨';count+=n}
+const extra=d.querySelector('#prompt');if(extra){extra.hidden=cat=='챗봇';extra.open=false}
+d.hidden=!n&&(!extra||extra.hidden);d.open=false;d.querySelector('small').textContent=n?n+'건':'별첨';count+=n}
 document.querySelector('output').textContent=count?'대화 '+count+'건'+(promptBox.hidden?'':'　/　별첨 1건'):promptBox.hidden?'조건에 맞는 대화가 없습니다.':'별첨 1건';label()}
 filters.forEach(f=>f.onclick=()=>{cat=f.textContent;filters.forEach(b=>b.setAttribute('aria-pressed',String(b===f)));update()});
-q.oninput=update;[...days,promptBox].forEach(d=>d.ontoggle=()=>{if(!d.open)d.querySelectorAll("details").forEach(el=>el.open=false);label()});
+[...days,promptBox].forEach(d=>d.ontoggle=()=>{if(!d.open)d.querySelectorAll("details").forEach(el=>el.open=false);label()});
 toggle.onclick=()=>{let state=toggle.textContent=='날짜 모두 펼치기';for(const d of days)if(!d.hidden)d.open=state;label()};update()
 </script></html>
